@@ -22,7 +22,7 @@
     "eslint": "10.17.0",
     "eslint-plugin-vue": "10.13.0",
     "typescript": "6.0.3",
-    "vite": "8.4.3",
+    "vite": "8.4.4",
     "vue-tsc": "3.4.1"
   }
 }
