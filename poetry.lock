@@ -459,14 +459,14 @@ resolved_reference = "e036ca140b1189ac3416bf7f1a342d4f2c9cf7e2"
 
 [[package]]
 name = "imagehash"
-version = "4.3.2"
+version = "5.0.3"
 description = "Image Hashing library"
 optional = false
-python-versions = "*"
+python-versions = ">=3.8"
 groups = ["main"]
 files = [
-    {file = "ImageHash-4.3.2-py2.py3-none-any.whl", hash = "sha256:02b0f965f8c77cd813f61d7d39031ea27d4780e7ebcad56c6cd6a709acc06e5f"},
-    {file = "ImageHash-4.3.2.tar.gz", hash = "sha256:e54a79805afb82a34acde4746a16540503a9636fd1ffb31d8e099b29bbbf8156"},
+    {file = "imagehash-5.0.3-py2.py3-none-any.whl", hash = "sha256:cd6ccb08e7fb16759444ec6071e468028be82e8c50f01d980ccc5f5f6acac568"},
+    {file = "imagehash-5.0.3.tar.gz", hash = "sha256:17d2755c25dea836daeb66f55da6e736a2ea32bd4b9f001dfb7a655a6e8c15d7"},
 ]
 
 [package.dependencies]
@@ -1836,4 +1836,4 @@ postgres = ["psycopg"]
 [metadata]
 lock-version = "2.1"
 python-versions = ">=3.14,<4.0"
-content-hash = "485679d353c375d2fdae9c1b6554c6130ad5ae1529809adee76732680f6cb882"
+content-hash = "fa6e266631e42c754afae4e3b4e3ee22ee693a8eed6c00e7e4c7e30dc242400f"
